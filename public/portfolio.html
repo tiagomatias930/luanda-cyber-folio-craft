@@ -2637,6 +2637,129 @@
     .project-card:hover::after, .skill-card:hover::after {
       opacity: 1;
     }
+    /* Portfolio refresh: match the supplied reference composition and proportions. */
+    body.light-mode {
+      --bg: #fff;
+      --bg2: #fff;
+      --bg3: #f7f7f7;
+      --line: #e8e8e8;
+      --text: #161616;
+      --muted: #626262;
+      --muted2: #888;
+      --accent: #e51b2b;
+      --accent2: #e51b2b;
+      --accent-rgb: 229, 27, 43;
+      --accent2-rgb: 229, 27, 43;
+      --accent-glow: rgba(229, 27, 43, .08);
+      --accent-border: rgba(229, 27, 43, .28);
+      --nav-bg: rgba(255, 255, 255, .94);
+      --surface: #fff;
+      --surface-strong: #f7f7f7;
+      --line-strong: rgba(229, 27, 43, .35);
+    }
+
+    body { display: flex; flex-direction: column; }
+    body::before, body::after { display: none; }
+    nav { position: absolute; padding: 14px max(24px, calc((100vw - 1200px) / 2)); border-bottom: 0; box-shadow: none; }
+    .nav-logo { display: flex; flex-direction: column; font-size: 1rem; line-height: 1.1; }
+    .nav-logo::before { content: 'TM'; color: var(--accent); font-weight: 900; font-size: 1.5rem; line-height: 1; }
+    .nav-logo span { display: none; }
+    .nav-links { gap: 26px; }
+    .nav-links a { color: #252525; text-transform: none; letter-spacing: 0; font-size: .82rem; }
+    .nav-cta { padding: 10px 20px; }
+    .nav-cta, .btn-primary { background: var(--accent); color: #fff; border-radius: 999px; }
+    .nav-cta:hover, .btn-primary:hover { background: #c91524; color: #fff; }
+    .btn-secondary { border-color: #ddd; border-radius: 999px; }
+    #hero { order: 1; min-height: 520px; padding: 110px 40px 54px; }
+    .hero-inner { grid-template-columns: minmax(0, 1fr) minmax(280px, 390px); gap: clamp(36px, 7vw, 100px); max-width: 1200px; }
+    .hero-name { font-size: clamp(3.6rem, 6vw, 5.6rem); line-height: 1; }
+    .hero-inner > div:first-child::before { content: "OLÁ, EU SOU"; display: block; margin-bottom: 10px; color: #272727; font: 700 .72rem 'Inter', sans-serif; letter-spacing: .13em; }
+    .hero-name em { font-style: normal; font-weight: 700; }
+    .hero-role, .role-text { color: var(--text); font-family: 'Inter', sans-serif; }
+    .hero-card { padding: 0; background: #e51b2b; border: 0; border-radius: 18px; box-shadow: none; transform: none; overflow: hidden; }
+    .hero-card::before { display: none; }
+    .hero-photo { aspect-ratio: 1/1; max-height: 420px; object-position: center 22%; border-radius: 0; margin: 0; box-shadow: none; mix-blend-mode: multiply; }
+    .hero-card:hover { transform: none; border-color: transparent; }
+    section { padding-top: 76px; padding-bottom: 76px; }
+    #stats, #skills, #experience, .hack-feed, .ticker-wrap { display: none !important; }
+    #skill-strip { order: 2; display: block; width: 100%; padding: 0 40px 72px; background: #fff; }
+    .skill-strip-inner { max-width: 1200px; margin: auto; display: grid; grid-template-columns: 1.1fr repeat(4, 1fr); gap: 16px; align-items: center; }
+    .skill-strip-copy { max-width: 220px; }
+    .skill-strip-copy strong { display: block; font-size: 1.1rem; line-height: 1.2; }
+    .skill-strip-copy p { margin-top: 7px; color: var(--muted); font-size: .76rem; line-height: 1.5; }
+    .skill-strip-item { min-height: 104px; padding: 16px; border: 1px solid #eee; border-radius: 12px; display: flex; flex-direction: column; justify-content: center; gap: 10px; box-shadow: 0 5px 20px rgba(0,0,0,.025); }
+    .skill-strip-item .ms { color: var(--accent); font-size: 24px; }
+    .skill-strip-item span:last-child { font-size: .78rem; font-weight: 600; }
+    #about { order: 3; }
+    .section-label { color: var(--accent); letter-spacing: .12em; }
+    .section-title { letter-spacing: -.045em; }
+    .about-grid { grid-template-columns: minmax(280px, .9fr) 1.1fr; gap: clamp(40px, 8vw, 110px); align-items: center; }
+    .about-photo-wrap { display: block; position: relative; max-width: 480px; }
+    .about-photo { display: block; width: 100%; aspect-ratio: 1/1; object-fit: cover; object-position: center 36%; border-radius: 18px; }
+    .about-accent { display: none; }
+    .about-grid > div:last-child > p:nth-of-type(n+3), .about-meta { display: none; }
+    .about-grid > div:last-child > p { color: var(--muted); font-size: .88rem; }
+    .about-grid > div:last-child > p:nth-of-type(2)::after { content: ''; display: block; }
+    .about-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin: 24px 0; }
+    .about-stat strong { display: block; color: var(--text); font-size: 1.35rem; font-weight: 800; }
+    .about-stat span { color: var(--muted); font-size: .68rem; }
+    .about-cta { display: inline-flex; align-items: center; gap: 8px; border-radius: 999px; padding: 11px 20px; color: #fff; background: var(--accent); text-decoration: none; font-weight: 700; font-size: .8rem; }
+    #projects { order: 4; background: #fff; border-block: 0; }
+    .projects-header { margin-bottom: 32px; }
+    .projects-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; }
+    .project-card:nth-child(n+5) { display: none !important; }
+    .project-card { background: #fff; border: 1px solid #eee; border-radius: 12px; box-shadow: 0 5px 18px rgba(0,0,0,.035); }
+    .project-card:hover { border-color: #e2b5b8; transform: translateY(-4px); box-shadow: 0 16px 32px rgba(25,10,10,.09); }
+    .project-thumb { height: auto; aspect-ratio: 16/10; background: #f0f0f0; border-bottom: 0; }
+    .project-thumb img { filter: none; }
+    .project-body { padding: 14px 16px; }
+    .project-title { display: flex; align-items: center; justify-content: space-between; gap: 8px; font-size: .88rem; margin-bottom: 4px; }
+    .project-title::after { content: '↗'; display: inline-grid; place-items: center; width: 22px; height: 22px; flex: 0 0 22px; border-radius: 50%; color: var(--accent); background: #fff2f3; font-size: .8rem; }
+    .project-desc { font-size: .69rem; line-height: 1.4; margin: 0; -webkit-line-clamp: 1; color: #777; }
+    .project-techs, .project-link, .project-card .project-body > div[style], .project-badge { display: none !important; }
+    .project-tech { background: #f7f7f7; color: #555; border-color: #eee; }
+    .project-link { color: var(--accent); }
+    .projects-all { display: inline-flex; align-items: center; gap: 6px; color: var(--accent); text-decoration: none; font-size: .75rem; font-weight: 700; white-space: nowrap; }
+    .b-gold, .b-sec, .b-ux, .b-ai, .project-badge { color: var(--accent); border-color: rgba(229,27,43,.18); }
+    #contact { order: 5; margin: 0 3%; padding: 38px 40px; background: #101216; color: #fff; border-radius: 16px; }
+    .contact-inner { max-width: 1200px; grid-template-columns: 1fr auto; gap: 32px; align-items: center; }
+    .contact-inner .section-label, .contact-inner .contact-sub, .contact-links { display: none; }
+    .contact-big { color: #fff; font-size: 0; line-height: 1.1; }
+    .contact-big br, .contact-big em { display: none; }
+    .contact-big::before { content: 'Tem um projecto em mente?'; display: block; color: #fff; font-size: clamp(1.6rem, 3vw, 2.5rem); }
+    .contact-email { display: none; }
+    .contact-cta { display: inline-flex; padding: 12px 22px; border-radius: 999px; background: var(--accent); color: #fff; text-decoration: none; font-size: .82rem; font-weight: 700; white-space: nowrap; }
+    footer { order: 6; width: 100%; max-width: 1280px; margin: auto; padding: 24px 40px; color: #666; background: #fff; font-size: .72rem; }
+    @media (max-width: 1024px) {
+      .hero-card { display: block; }
+      .about-photo-wrap { display: block; }
+    }
+    @media (max-width: 900px) {
+      .hero-inner { grid-template-columns: minmax(0, 1fr) minmax(220px, 300px); gap: 32px; }
+      .projects-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .skill-strip-inner { grid-template-columns: repeat(4, 1fr); }
+      .skill-strip-copy { grid-column: 1 / -1; max-width: none; }
+    }
+    @media (max-width: 768px) {
+      nav { padding: 12px 18px; }
+      .nav-links { display: none; }
+      .hero-card { display: block; max-width: 290px; }
+      .hero-inner { grid-template-columns: 1fr; }
+      .hero-photo { max-height: 380px; }
+      .about-grid { grid-template-columns: 1fr; }
+      .about-photo-wrap { max-width: 420px; }
+      #skill-strip { padding: 0 18px 50px; }
+      .skill-strip-inner { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .skill-strip-copy { grid-column: 1 / -1; }
+      #contact { margin: 0 16px; padding: 28px 24px; }
+      .contact-inner { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 600px) {
+      #hero { padding: 100px 18px 48px; }
+      .projects-grid { grid-template-columns: 1fr; }
+      .hero-card { width: min(78%, 290px); margin-inline: auto; }
+      .hero-photo { max-height: 360px; }
+    }
   </style>
 </head>
 
@@ -2646,10 +2769,11 @@
   <nav>
     <a class="nav-logo" href="#hero">Tiago<span>.</span></a>
     <ul class="nav-links">
+      <li><a href="#hero">Início</a></li>
       <li><a href="#about" data-i18n="nav.about">Sobre</a></li>
-      <li><a href="#skills" data-i18n="nav.skills">Competências</a></li>
-      <li><a href="#projects" data-i18n="nav.projects">Projetos</a></li>
-      <li><a href="#experience" data-i18n="nav.experience">Experiência</a></li>
+      <li><a href="#projects" data-i18n="nav.projects">Portfólio</a></li>
+      <li><a href="#skill-strip">Serviços</a></li>
+      <li><a href="#contact">Contacto</a></li>
     </ul>
     <div class="nav-actions">
       <div class="lang-switcher">
@@ -2713,8 +2837,21 @@
         </div>
       </div>
       <div class="hero-card">
-        <img class="hero-photo" src="jame.jpg" alt="Tiago Matias" />
+          <img class="hero-photo" src="james.jpg" alt="Tiago Matias" />
       </div>
+    </div>
+  </section>
+
+  <section id="skill-strip" aria-label="Competências principais">
+    <div class="skill-strip-inner">
+      <div class="skill-strip-copy">
+        <strong>Competências para transformar ideias em soluções</strong>
+        <p>Design e desenvolvimento com foco em experiências úteis e claras.</p>
+      </div>
+      <div class="skill-strip-item"><span class="ms">design_services</span><span>UI/UX Design</span></div>
+      <div class="skill-strip-item"><span class="ms">code</span><span>Web Development</span></div>
+      <div class="skill-strip-item"><span class="ms">phone_iphone</span><span>Mobile Apps</span></div>
+      <div class="skill-strip-item"><span class="ms">smart_toy</span><span>AI &amp; Automation</span></div>
     </div>
   </section>
 
@@ -2723,7 +2860,7 @@
     <div class="section-inner">
       <div class="about-grid">
         <div class="about-photo-wrap reveal">
-          <img class="about-photo" src="ternoMatias.png" alt="Tiago Matias" />
+          <img class="about-photo" src="pc.jpeg" alt="Tiago Matias a trabalhar ao computador" />
           <div class="about-accent"><img style="width: 60px; height: 60px;"
               src="data:image/png;base64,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"
               alt="42logo"></div>
@@ -2733,6 +2870,12 @@
           <h2 class="section-title" data-i18n="about.subtitle">Desenvolvedor de Software &amp;<br /><em style="font-style:italic;color:var(--accent)">Engenheiro de Software</em></h2>
           <p data-i18n="about.p1">Desenvolvedor de Software com mais de 3 anos de experiência prática em aplicações web, mobile e automação de sistema. Atuação em ciclos completos de desenvolvimento.</p>
           <p data-i18n="about.p2">Possuo experiência em voluntariado técnico com a <strong>United Nations Volunteers (UNV)</strong>, colaboração com equipas internacionais no <strong>Expo Japão 2025 (Osaka)</strong> e num programa de transformação digital no setor de Petróleo e Gás (<strong>Pumangol</strong>).</p>
+          <div class="about-stats" aria-label="Resultados">
+            <div class="about-stat"><strong>3+</strong><span>Anos de experiência</span></div>
+            <div class="about-stat"><strong>80+</strong><span>Utilizadores alcançados</span></div>
+            <div class="about-stat"><strong>7+</strong><span>Países alcançados</span></div>
+          </div>
+          <a class="about-cta" href="mailto:tiagomatias072@gmail.com">Vamos conversar <span class="ms sm">arrow_forward</span></a>
           <p data-i18n="about.p3">Familiaridade com engenharia de dados, automação com n8n, Integração de sistema de pagamentos e controlo de versões com Git/GitLab. Em desenvolvimento contínuo de competências em testes automatizados (Jest, React Testing Library).</p>
           <p data-i18n="about.p4">Formação em Engenharia de Software pela <strong>42Luanda</strong> (Common Core concluído e Especialização Advanced em andamento). Comunicação em português nativo e inglês técnico/intermediário, com experiência prática com equipas internacionais.</p>
           <div class="about-meta">
@@ -2923,7 +3066,9 @@
         <div class="reveal">
           <div class="section-label" data-i18n="projects.title">Portfólio</div>
           <h2 class="section-title" data-i18n="projects.subtitle">Projetos <em style="font-style:italic;color:var(--accent)">selecionados</em></h2>
+          <p class="section-desc">Uma selecção de projectos recentes em desenvolvimento web e mobile.</p>
         </div>
+        <a class="projects-all" href="projects.html">Ver todos os projectos <span class="ms sm">arrow_forward</span></a>
       </div>
       <div class="projects-grid" id="projectsGrid">
 
@@ -3314,6 +3459,7 @@
           </a>
         </div>
       </div>
+      <a class="contact-cta" href="mailto:tiagomatias072@gmail.com">Entrar em contacto <span class="ms sm">arrow_forward</span></a>
 
     </div>
   </section>
