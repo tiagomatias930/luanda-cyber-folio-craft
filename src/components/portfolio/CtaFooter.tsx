@@ -141,7 +141,6 @@ export function CtaFooter({ lang }: CtaFooterProps) {
                     rel="noreferrer"
                     className="hover:text-electric-cobalt transition-colors"
                   >
-                    {footer.certifications}
                   </a>
                 </li>
                 <li>
@@ -156,10 +155,7 @@ export function CtaFooter({ lang }: CtaFooterProps) {
             </div>
           </div>
 
-          <div className="mt-10 border-t border-hairline pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-[13px] text-steel-gray">
-            <span>{footer.copyright}</span>
-            <span>Sunlit Cream · Cobalt Pulse</span>
-          </div>
+          
         </div>
       </footer>
     </>

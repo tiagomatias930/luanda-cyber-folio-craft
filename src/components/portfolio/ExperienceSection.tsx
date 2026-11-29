@@ -77,7 +77,6 @@ export function ExperienceSection({ lang }: ExperienceSectionProps) {
               className="dock-btn-ghost self-start md:self-auto !py-2.5 !px-5 !text-[14px]"
             >
               <Award className="h-4 w-4 text-vivid-violet" />
-              <span>{te.certCta}</span>
               <ArrowUpRight className="h-4 w-4" />
             </a>
           </div>

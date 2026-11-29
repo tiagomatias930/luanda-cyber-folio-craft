@@ -193,7 +193,6 @@ export const UI_COPY = {
       eyebrow: "Percurso",
       title: "Experiência profissional",
       subtitle: "Desenvolvimento web e mobile, arquitetura de software e soluções educacionais.",
-      certCta: "Aceder à Biblioteca de Certificações",
     },
     cta: {
       title: "Vamos construir algo sólido juntos?",
@@ -208,7 +207,6 @@ export const UI_COPY = {
       socialTitle: "Redes & Perfis",
       resourcesTitle: "Contacto & Recursos",
       copyright: "© 2026 Tiago Matias · Luanda (Talatona), Angola",
-      certifications: "Certificações 42",
     },
   },
   en: {
