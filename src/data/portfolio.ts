@@ -377,7 +377,7 @@ export const PROJECTS: ProjectItem[] = [
       en: "Prompt engineering competition platform. Led full UI/UX design, front-end architecture, and AI/LLM integrations.",
     },
     techs: ["React Native", "TypeScript", "AI Learning"],
-    links: [{ label: { pt: "Ver Projecto", en: "View Project" }, url: "https//:v0-skillar-competition-mf4u2dzgg-tiago-matias-projects.vercel.app"}],
+    links: [{ label: { pt: "Ver Projecto", en: "View Project" }, url: "v0-skillar-competition-mf4u2dzgg-tiago-matias-projects.vercel.app"}],
   },
   {
     id: "ngola-tutor",
