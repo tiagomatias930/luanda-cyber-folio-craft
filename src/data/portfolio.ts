@@ -62,7 +62,7 @@ export interface EducationItem {
 
 export const PROFILE = {
   name: "Tiago Matias",
-  shortBrand: "Tiago.",
+  shortBrand: "Potfólio.",
   email: "tiagomatias072@gmail.com",
   phone: "+244 957 844 802",
   location: "Luanda (Talatona), Angola",
@@ -377,7 +377,7 @@ export const PROJECTS: ProjectItem[] = [
       en: "Prompt engineering competition platform. Led full UI/UX design, front-end architecture, and AI/LLM integrations.",
     },
     techs: ["React Native", "TypeScript", "AI Learning"],
-    links: [{ label: { pt: "Ver Projecto", en: "View Project" }, url: "https://42skillar.geniomatias.me/" }],
+    links: [{ label: { pt: "Ver Projecto", en: "View Project" }, url: "https//:v0-skillar-competition-mf4u2dzgg-tiago-matias-projects.vercel.app"}],
   },
   {
     id: "ngola-tutor",
@@ -421,7 +421,7 @@ export const PROJECTS: ProjectItem[] = [
   },
   {
     id: "agriconnect",
-    title: "Agriconnect",
+    title: "Agrocia",
     category: ["web", "mobile", "ai"],
     featured: true,
     badge: { label: { pt: "Agrotech", en: "Agrotech" }, tone: "forest" },
@@ -484,22 +484,8 @@ export const PROJECTS: ProjectItem[] = [
       pt: "Aplicação SaaS completa para multi-streaming simultâneo para YouTube, Twitch, Facebook, TikTok, Instagram e LinkedIn.",
       en: "Full SaaS multi-streaming platform broadcasting simultaneously to YouTube, Twitch, Facebook, TikTok, Instagram, and LinkedIn.",
     },
-    techs: ["Next.js", "TypeScript", "Supabase"],
+    techs: ["Next.js", "TypeScript"],
     links: [{ label: { pt: "Ver Projecto", en: "View Project" }, url: "https://multi-streaming-platform.vercel.app" }],
-  },
-  {
-    id: "nexus-app",
-    title: "Nexus App",
-    category: ["mobile"],
-    badge: { label: { pt: "Networking", en: "Networking" }, tone: "neutral" },
-    image: "/nexus_app_mockup.png",
-    description: {
-      pt: "Aplicação mobile que conecta influenciadores digitais com marcas, desenvolvida em equipa com WebSockets e Firebase.",
-      en: "Mobile app connecting digital influencers with brands, built collaboratively with WebSockets and Firebase.",
-    },
-    techs: ["React Native", "Firebase", "Web3", "WebSockets"],
-    links: [],
-    unavailable: true,
   },
   {
     id: "meow-loop",
@@ -602,8 +588,8 @@ export const PROJECTS: ProjectItem[] = [
       en: "Steganography script to conceal confidential messages inside PNG images without visible distortion.",
     },
     techs: ["Python", "Steganography", "Security"],
-    links: [],
-    unavailable: true,
+    links: [{ label: { pt: "Ver Projecto", en: "View Project" }, url: "https://nobodysee.vercel.app" }],
+    unavailable: false,
   },
   {
     id: "lbu-dev",
