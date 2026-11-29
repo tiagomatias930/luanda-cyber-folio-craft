@@ -54,15 +54,6 @@ export function Navbar({ lang, onToggleLang }: NavbarProps) {
           </button>
 
           <a
-            href={cvHref}
-            download
-            className="dock-btn-ghost !py-2 !px-4 !text-[14px]"
-          >
-            <Download className="h-3.5 w-3.5" />
-            <span>{t.cv}</span>
-          </a>
-
-          <a
             href="#contact"
             className="dock-btn-primary !py-2 !px-5 !text-[14px]"
           >

@@ -136,15 +136,6 @@ export function CtaFooter({ lang }: CtaFooterProps) {
                 </li>
                 <li>
                   <a
-                    href={PROFILE.certificationsUrl}
-                    target="_blank"
-                    rel="noreferrer"
-                    className="hover:text-electric-cobalt transition-colors"
-                  >
-                  </a>
-                </li>
-                <li>
-                  <a
                     href={`mailto:${PROFILE.email}`}
                     className="hover:text-electric-cobalt transition-colors"
                   >

@@ -70,10 +70,9 @@ export const PROFILE = {
   github: "https://github.com/tiagomatias930",
   linkedin: "https://www.linkedin.com/in/tiagomatias-062b88217",
   googleDevs: "https://g.dev/tiagomatias",
-  certificationsUrl: "https://biblioteca-42.up.railway.app/",
   cvPt: "/asset/Tiago_Matias_CV.pdf",
   cvEn: "/asset/Tiago_Matias_CV_EN.pdf",
-  heroPhoto: "/james.jpg",
+  heroPhoto: "/ternoMatias.png",
   aboutPhoto: "/pc.jpeg",
 };
 
@@ -337,7 +336,7 @@ export const SKILL_GROUPS: SkillGroup[] = [
       { name: "Git / GitHub", level: { pt: "Avançado", en: "Advanced" }, percent: 92 },
       { name: "Docker & n8n", level: { pt: "Intermediário-Avançado", en: "Upper-Intermediate" }, percent: 80 },
     ],
-    tags: ["Arquitetura de Software", "Metodologias Ágeis", "Docker", "Git / GitHub", "n8n", "Agentes de IA"],
+    tags: ["Arquitetura de Software", "Metodologias Ágeis", "Docker", "Git / GitHub", "Jira", "Miro"],
   },
   {
     id: "qa-security",
@@ -695,6 +694,26 @@ export const EXPERIENCES: ExperienceItem[] = [
     },
   },
   {
+    id: "unv",
+    organization: "United Nations Volunteers (UNV)",
+    role: {
+      pt: "Desenvolvedor de Software Técnico Júnior — Inovação e Desenvolvimento",
+      en: "Junior Technical Software Developer — Innovation and Development",
+    },
+    period: { pt: "07/2026 – Presente", en: "07/2026 – Present" },
+    location: { pt: "Voluntariado Online, Alemanha", en: "Online Volunteering, Germany" },
+    bullets: {
+      pt: [
+        "Voluntário Online (UNV), prestando apoio em pesquisa e desenvolvimento digital para projetos de impacto social em Inteligência Artificial, agricultura inteligente para o clima e presença digital de organizações.",
+        "Contribuiu para análise de plataformas, recomendações técnicas e documentação de conhecimento para equipas internacionais.",
+      ],
+      en: [
+        "Online Volunteer (UNV), providing research and digital development support for social-impact projects in Artificial Intelligence, climate-smart agriculture, and organizations' digital presence.",
+        "Contributed to platform analysis, technical recommendations, and knowledge documentation for international teams.",
+      ],
+    },
+  },
+  {
     id: "odomatech",
     organization: "OdomaTech",
     role: {
@@ -731,6 +750,26 @@ export const EXPERIENCES: ExperienceItem[] = [
       en: [
         "Developed technological solutions for the education sector.",
         "Collaborated with multidisciplinary teams on feature delivery.",
+      ],
+    },
+  },
+  {
+    id: "pumangol",
+    organization: "Pumangol",
+    role: {
+      pt: "Web Designer (UI/UX)",
+      en: "Web Designer (UI/UX)",
+    },
+    period: { pt: "07/2025 – 05/2026", en: "07/2025 – 05/2026" },
+    location: { pt: "Luanda, Angola", en: "Luanda, Angola" },
+    bullets: {
+      pt: [
+        "Projetou interfaces UI/UX para o programa de transformação digital do setor de Petróleo & Gás, produzindo protótipos de alta fidelidade para múltiplas plataformas.",
+        "Colaborou com equipas multidisciplinares (produto, engenharia e negócio) em ambiente ágil (Scrum), entregando protótipos interativos alinhados com os requisitos do cliente e padrões visuais corporativos.",
+      ],
+      en: [
+        "Designed UI/UX interfaces for the Oil & Gas sector's digital transformation program, producing high-fidelity prototypes for multiple platforms.",
+        "Collaborated with cross-functional teams (product, engineering, and business) in an agile (Scrum) environment, delivering interactive prototypes aligned with client requirements and corporate visual standards.",
       ],
     },
   },

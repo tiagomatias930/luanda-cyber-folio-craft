@@ -22,7 +22,6 @@ export function AboutSection({ lang }: AboutSectionProps) {
     <section id="about" className="py-16 md:py-20">
       <div className="mx-auto max-w-[1200px] px-6">
         <div className="grid gap-10 lg:grid-cols-[400px_1fr] lg:items-start">
-          {/* Left column: Photo + Metadata */}
           <div className="space-y-4">
             <div className="dock-card p-3">
               <div className="overflow-hidden rounded-card bg-surface-ivory shadow-screenshot">

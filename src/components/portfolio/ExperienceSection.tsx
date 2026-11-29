@@ -69,16 +69,6 @@ export function ExperienceSection({ lang }: ExperienceSectionProps) {
               </h2>
               <p className="mt-3 text-[16px] text-slate-gray">{te.subtitle}</p>
             </div>
-
-            <a
-              href={PROFILE.certificationsUrl}
-              target="_blank"
-              rel="noreferrer"
-              className="dock-btn-ghost self-start md:self-auto !py-2.5 !px-5 !text-[14px]"
-            >
-              <Award className="h-4 w-4 text-vivid-violet" />
-              <ArrowUpRight className="h-4 w-4" />
-            </a>
           </div>
 
           <div className="mt-8 grid gap-4 md:grid-cols-2 lg:grid-cols-3">

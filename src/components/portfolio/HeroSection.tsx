@@ -83,7 +83,6 @@ export function HeroSection({ lang }: HeroSectionProps) {
             <div className="space-y-4">
               <div className="flex flex-wrap items-center gap-2">
                 <span className="inline-flex items-center gap-1.5 rounded-tag bg-lavender-mist px-2.5 py-1 text-[12px] font-medium text-vivid-violet">
-                  <Sparkles className="h-3.5 w-3.5" />
                   Next.js · React · React Native · Flutter · Node.js
                 </span>
                 <span className="inline-flex items-center gap-1 rounded-tag bg-surface-ivory border border-hairline px-2.5 py-1 text-[12px] font-medium text-slate-gray">
