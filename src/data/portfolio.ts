@@ -488,19 +488,7 @@ export const PROJECTS: ProjectItem[] = [
     techs: ["Next.js", "TypeScript"],
     links: [{ label: { pt: "Ver Projecto", en: "View Project" }, url: "https://multi-streaming-platform.vercel.app" }],
   },
-  {
-    id: "meow-loop",
-    title: "Meow Loop: Endless Rescue",
-    category: ["security"],
-    badge: { label: { pt: "GameJampes Semi-finalist", en: "GameJampes Semi-finalist" }, tone: "violet" },
-    image: "/meow.png",
-    description: {
-      pt: "Jogo de ação na terceira pessoa com puzzles Sci-Fi, inspirado no Gato de Schrödinger e semi-finalista intercontinental no GameJampes.",
-      en: "Third-person Sci-Fi action-puzzle game inspired by Schrödinger's Cat; intercontinental semi-finalist at GameJampes.",
-    },
-    techs: ["Godot Engine", "GDScript", "Linux"],
-    links: [{ label: { pt: "Ver Projecto", en: "View Project" }, url: "https://gkomba.itch.io/meow-loop-endless-rescue" }],
-  },
+  
   {
     id: "waf",
     title: "Web Application Firewall",
