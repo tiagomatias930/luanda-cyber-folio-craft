@@ -68,7 +68,7 @@ export const PROFILE = {
   location: "Luanda (Talatona), Angola",
   website: "https://timatias.vercel.app",
   github: "https://github.com/tiagomatias930",
-  linkedin: "https://www.linkedin.com/in/tiagomatias-062b88217",
+  linkedin: "https://www.linkedin.com/in/timatias/",
   googleDevs: "https://g.dev/tiagomatias",
   cvPt: "/asset/Tiago_Matias_CV.pdf",
   cvEn: "/asset/Tiago_Matias_CV_EN.pdf",
@@ -150,7 +150,7 @@ export const UI_COPY = {
       },
       {
         label: "Portfólio Entregue",
-        value: "19+ apps",
+        value: "14+ apps",
         detail: "Soluções Educacionais, SaaS, QA & Agentes de IA",
         tone: "cobalt" as const,
       },
@@ -180,7 +180,7 @@ export const UI_COPY = {
       eyebrow: "Portfólio",
       title: "Projetos selecionados",
       subtitle: "Aplicações reais em produção, produtos mobile, soluções com IA e protótipos UI/UX.",
-      showAll: "Ver todos os 19 projectos",
+      showAll: "Ver todos os 14 projectos",
       showFeatured: "Ver apenas destaques",
       unavailable: "Privado / Indisponível",
     },
@@ -242,7 +242,7 @@ export const UI_COPY = {
       },
       {
         label: "Shipped Portfolio",
-        value: "19+ apps",
+        value: "14+ apps",
         detail: "EdTech, SaaS, QA & AI Agent Solutions",
         tone: "cobalt" as const,
       },
@@ -272,7 +272,7 @@ export const UI_COPY = {
       eyebrow: "Portfolio",
       title: "Selected projects",
       subtitle: "Production web apps, mobile products, AI solutions, and UI/UX prototypes.",
-      showAll: "View all 19 projects",
+      showAll: "View all 14 projects",
       showFeatured: "Show featured only",
       unavailable: "Private / Unavailable",
     },
@@ -366,19 +366,18 @@ export const PROJECT_CATEGORIES: { id: ProjectCategory; label: { pt: string; en:
 
 export const PROJECTS: ProjectItem[] = [
   {
-    id: "skillarcode",
-    title: "SkillarCode",
-    category: ["web", "mobile", "ai"],
+    id: "mandaja",
+    title: "MandaJá",
+    category: ["web"],
     featured: true,
-    badge: { label: { pt: "Destaque", en: "Featured" }, tone: "cobalt" },
-    image: "/Screenshot From 2026-04-02 00-06-08.png",
+    badge: { label: { pt: "Fintech · PWA", en: "Fintech · PWA" }, tone: "cobalt" },
+    image: "/mandaja.jpg",
     description: {
-      pt: "Plataforma de competição para prompt engineering. Responsável por todo o design, front-end e integração de modelos de IA e LLMs.",
-      en: "Prompt engineering competition platform. Led full UI/UX design, front-end architecture, and AI/LLM integrations.",
+      pt: "Aplicação PWA para gerir a poupança mensal em kwanzas (AOA), acompanhar metas financeiras e solicitar levantamentos com segurança. Integrada ao ecossistema Multicaixa, EMIS e IBAN AOA.",
+      en: "PWA app for managing monthly savings in Angolan kwanzas (AOA), tracking financial goals, and requesting withdrawals securely. Built for the Multicaixa, EMIS, and IBAN AOA ecosystem.",
     },
-    techs: ["React Native", "TypeScript", "AI Learning"],
-    links: [{label: { pt: "Ver Vídeo", en: "Watch Video" },
-        url: "https://drive.google.com/file/d/1uQk4ZR_LJCkcFCrBY308aXzKZGW80Nfb/view?usp=drive_link",],
+    techs: ["PWA", "Fintech", "Multicaixa / EMIS", "IBAN AOA"],
+    links: [{ label: { pt: "Abrir App", en: "Open App" }, url: "https://manda-ja.vercel.app/" }],
   },
   {
     id: "ngola-tutor",
@@ -433,20 +432,6 @@ export const PROJECTS: ProjectItem[] = [
     },
     techs: ["React Native", "Flutter", "React.js", "TypeScript", "Python"],
     links: [{ label: { pt: "Explorar Solução", en: "Explore Solution" }, url: "https://www.agriconnect-ao.app/" }],
-  },
-  {
-    id: "chronicles",
-    title: "Chronicles of the Unspoken",
-    category: ["ai", "web"],
-    featured: true,
-    badge: { label: { pt: "DeepMind Hackathon", en: "DeepMind Hackathon" }, tone: "violet" },
-    image: "/chron.png",
-    description: {
-      pt: "Jogo RPG tático imersivo de investigação criminal onde o jogador resolve crimes coletando pistas e entrevistando testemunhas com IA.",
-      en: "Immersive tactical criminal investigation RPG where players solve crimes by gathering clues and interviewing AI witnesses.",
-    },
-    techs: ["React.js", "Gemini 2.5 Live", "Google Cloud"],
-    links: [{ label: { pt: "Ver Projecto", en: "View Project" }, url: "https://chronicles-of-the-unspoken.vercel.app/" }],
   },
   {
     id: "heetch-easy",
@@ -580,30 +565,6 @@ export const PROJECTS: ProjectItem[] = [
     links: [{ label: { pt: "Ver Projecto", en: "View Project" }, url: "https://nobodysee.vercel.app" }],
     unavailable: false,
   },
-  {
-    id: "lbu-dev",
-    title: "Lbu.dev",
-    category: ["web", "ai"],
-    description: {
-      pt: "Landing page de serviços de automação com inteligência artificial, agentes de suporte e fluxos de trabalho n8n.",
-      en: "Landing page showcasing AI automation services, support agents, and n8n workflow engineering.",
-    },
-    techs: ["n8n", "AI Agents", "Web"],
-    links: [],
-    unavailable: true,
-  },
-  {
-    id: "frota-plus",
-    title: "Sistema Frota+",
-    category: ["design"],
-    description: {
-      pt: "Protótipo completo de controlo de combustível e manutenção de frota corporativa desenvolvido no Figma.",
-      en: "Complete corporate fleet fuel and maintenance control system prototype designed in Figma.",
-    },
-    techs: ["Figma", "UI/UX", "Prototyping"],
-    links: [],
-    unavailable: true,
-  },
 ];
 
 export const HIGHLIGHTS: HighlightItem[] = [
@@ -626,16 +587,6 @@ export const HIGHLIGHTS: HighlightItem[] = [
     },
     url: "https://committers.top/angola",
     tone: "forest",
-  },
-  {
-    id: "deepmind-2026",
-    badge: { pt: "DeepMind Hackathon 2026", en: "DeepMind Hackathon 2026" },
-    title: {
-      pt: "Chronicles of the Unspoken — Jogo de Investigação Criminal com IA",
-      en: "Chronicles of the Unspoken — AI Criminal Investigation Game",
-    },
-    url: "https://devpost.com/software/chronicles-of-the-unspoken",
-    tone: "violet",
   },
   {
     id: "htb-ctf",

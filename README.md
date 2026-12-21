@@ -117,7 +117,7 @@ npm run preview
 
 - **Email:** tiagomatias072@gmail.com
 - **GitHub:** [tiagomatias930](https://github.com/tiagomatias930)
-- **LinkedIn:** [Tiago Matias](https://www.linkedin.com/in/tiago-matias-062b88217)
+- **LinkedIn:** [Tiago Matias](https://www.linkedin.com/in/timatias/)
 - **Behance:** [tiagomatias42](https://www.behance.net/tiagomatias42)
 - **Google Devs:** [tiagomatias](https://g.dev/tiagomatias)
 - **Localização:** Luanda, Angola
