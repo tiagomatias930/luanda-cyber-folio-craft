@@ -76,9 +76,9 @@ export function ExperienceSection({ lang }: ExperienceSectionProps) {
               <div key={exp.id} className="dock-card p-6 flex flex-col justify-between">
                 <div>
                   <div className="flex items-start justify-between gap-3">
-                    <div>
+                    <div className="min-w-0">
                       <div className="inline-flex items-center gap-2 text-[13px] font-medium text-electric-cobalt">
-                        <Briefcase className="h-3.5 w-3.5" />
+                        <Briefcase className="h-3.5 w-3.5 shrink-0" />
                         <span>{exp.period[lang]}</span>
                       </div>
                       <h3 className="mt-1.5 text-[20px] font-semibold text-ink-charcoal">
@@ -88,6 +88,20 @@ export function ExperienceSection({ lang }: ExperienceSectionProps) {
                         {exp.role[lang]}
                       </p>
                     </div>
+                    {exp.logo && (
+                      <div
+                        className={`shrink-0 overflow-hidden rounded-tag border border-hairline px-2.5 py-1.5 flex items-center justify-center ${
+                          exp.logoBg === "dark" ? "bg-[#121224]" : "bg-pure-white"
+                        }`}
+                      >
+                        <img
+                          src={exp.logo}
+                          alt={exp.organization}
+                          loading="lazy"
+                          className="h-8 w-auto max-w-[96px] object-contain"
+                        />
+                      </div>
+                    )}
                   </div>
 
                   <p className="mt-1 text-[13px] text-slate-gray">{exp.location[lang]}</p>

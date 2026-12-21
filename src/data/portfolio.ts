@@ -28,6 +28,8 @@ export interface ProjectItem {
 export interface ExperienceItem {
   id: string;
   organization: string;
+  logo?: string;
+  logoBg?: "dark" | "light";
   role: { pt: string; en: string };
   period: { pt: string; en: string };
   location: { pt: string; en: string };
@@ -602,8 +604,36 @@ export const HIGHLIGHTS: HighlightItem[] = [
 
 export const EXPERIENCES: ExperienceItem[] = [
   {
+    id: "bitkamba-digital",
+    organization: "BitKamba Digital",
+    logo: "/bitkamba.png",
+    logoBg: "light",
+    role: {
+      pt: "Técnico de TI",
+      en: "IT Technician",
+    },
+    period: { pt: "12/2026 – Presente", en: "12/2026 – Present" },
+    location: { pt: "Talatona, Luanda, Angola", en: "Talatona, Luanda, Angola" },
+    bullets: {
+      pt: [
+        "Suporte técnico (Help Desk): resolução de falhas de software, configuração de contas de e-mail corporativo, gestão de permissões e apoio rápido a colaboradores, parceiros e clientes.",
+        "Gestão de alojamento e domínios: configuração de servidores, certificados SSL, DNS e e-mails profissionais para sites e sistemas desenvolvidos para clientes.",
+        "Testes e implementação: apoio à equipa de programação na verificação de falhas (QA), instalação de sistemas e configuração de ferramentas de automação e atendimento.",
+        "Desenvolvimento de software interno da empresa.",
+      ],
+      en: [
+        "Technical support (Help Desk): troubleshooting software issues, configuring corporate email accounts, managing permissions, and providing prompt support to staff, partners, and clients.",
+        "Hosting and domain management: configuring servers, SSL certificates, DNS, and professional email accounts for client websites and systems.",
+        "Testing and deployment: supporting the engineering team with bug verification (QA), system installation, and configuration of automation and customer service tools.",
+        "Development of internal company software.",
+      ],
+    },
+  },
+  {
     id: "jv-solutions",
     organization: "JV Solutions AO",
+    logo: "/jv-solutions.png",
+    logoBg: "dark",
     role: {
       pt: "Engenheiro de Software Júnior",
       en: "Junior Software Engineer",
@@ -622,6 +652,8 @@ export const EXPERIENCES: ExperienceItem[] = [
   {
     id: "unv",
     organization: "United Nations Volunteers (UNV)",
+    logo: "/unv.png",
+    logoBg: "dark",
     role: {
       pt: "Desenvolvedor de Software Técnico Júnior — Inovação e Desenvolvimento",
       en: "Junior Technical Software Developer — Innovation and Development",
@@ -642,6 +674,8 @@ export const EXPERIENCES: ExperienceItem[] = [
   {
     id: "odomatech",
     organization: "OdomaTech",
+    logo: "/odomatech.png",
+    logoBg: "light",
     role: {
       pt: "Engenheiro de Software",
       en: "Software Engineer",
@@ -682,6 +716,8 @@ export const EXPERIENCES: ExperienceItem[] = [
   {
     id: "pumangol",
     organization: "Pumangol",
+    logo: "/pumangol.png",
+    logoBg: "dark",
     role: {
       pt: "Web Designer (UI/UX)",
       en: "Web Designer (UI/UX)",
